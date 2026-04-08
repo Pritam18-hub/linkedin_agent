@@ -1,2 +1,5 @@
-openai>=1.65.0
-python-dotenv>=1.0.1
+streamlit
+pandas
+sqlalchemy
+python-dotenv
+openai
